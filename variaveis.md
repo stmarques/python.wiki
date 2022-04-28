@@ -11,7 +11,7 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ``variavel  =  "Olá, mundo!"``
 
-``print ( variavel )`` 
+``print (variavel)`` 
 
 ## EXEMPLOS
 
