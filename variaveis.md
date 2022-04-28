@@ -4,8 +4,6 @@ Variáveis são espaços na memória para a realização de operações.
 
 Ex.: soma = valor1 + valor2
 
-Todas as variáveis são consideradas um objeto em python.
-
 Cada variável possui um endereço de memória, o nome atribuído a ela trata-se apenas de uma referência para o desenvolvedor. Ao estudar uma nova linguagem de programação, consulte sempre a documentação para verificar quais são os tipos de variáveis disponíveis
 
 str (string): texto
