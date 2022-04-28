@@ -13,34 +13,38 @@ CARACTERÍSTICAS
 
 TRILHAS
 
-    Inteligência Artificial
-    Data Science
-    Machine Learning
-    Internet das Coisas (IoT) MicroPython
-    Desenvolvimento Web
-    Jogos (PyGame)
-    Mobile (KiVy)
+* Inteligência Artificial
+* Data Science
+* Machine Learning
+* Internet das Coisas (IoT) MicroPython
+* Desenvolvimento Web
+* Jogos (PyGame)
+* Mobile (KiVy)
 
 PRINCIPAIS FRAMEWORS WEB
 
-    Flask
-    Jinja
-    Django
-    Web2py
+* Flask
+* Jinja
+* Django
+* Web2py
 
 ALGUMAS BIBLIOTECAS
 
-    NumPy: processamento número com vetores e matrizes.
-    SciPy: processamento de sinasis, equações diferenciais, álgebra linear, otimização, funções matemáticas e estatística.
-    Pandas: combina alto desempenho de processamento de vetores da NumPy com manipulação de planilhas de banco de dados relacionais.
-    Matplotlib: mais popular biblioteca para visualização de dados bidimensionais e plotagens.
-    Scikit-learn e TensorFlow: ferramenta para machine learning.
-    Stasmodels: estatística clássica, regressão linear, séries temporais.
+* NumPy: processamento número com vetores e matrizes.
+* SciPy: processamento de sinasis, equações diferenciais, álgebra linear, otimização, funções matemáticas e estatística.
+* Pandas: combina alto desempenho de processamento de vetores da NumPy com manipulação de planilhas de banco de dados relacionais.
+* Matplotlib: mais popular biblioteca para visualização de dados bidimensionais e plotagens.
+* Scikit-learn e TensorFlow: ferramenta para machine learning.
+* Stasmodels: estatística clássica, regressão linear, séries temporais.
 
 AMBIENTES DE DESENVOLVIMENTO
 
-    Ipython e Jupyter: Ipython é um interpretador interetivo (Kernel), sendo o Jupyter notebook um aplicativo web que permite criar e compartilhar documentos com códito ativo.
-    Spyder (IDE que acompanha o projeto Anaconda): https://www.spyder-ide.org/ Ver depois: https://www.anaconda.com/
+* Ipython e Jupyter: Ipython é um interpretador interetivo (Kernel), sendo o Jupyter notebook um aplicativo web que permite criar e compartilhar documentos com códito ativo.
+
+* Spyder (IDE que acompanha o projeto Anaconda)
+[spyder-ide](https://www.spyder-ide.org/)
+[anaconda](https://www.anaconda.com/)
+
 
 OUTRAS IDES
 
