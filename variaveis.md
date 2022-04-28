@@ -1,4 +1,4 @@
-# ## Variáveis são espaços na memória para a realização de operações. 
+# Variáveis são espaços na memória para a realização de operações. 
 
 Exemplo: ``soma = valor1 + valor2``
 
