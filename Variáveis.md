@@ -39,3 +39,11 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 ``valorBool = True``
 
 ``print(("valorBool é uma variável do tipo {}".format(type(valorBool))))``
+
+Ver mais:
+
+**complex: número complexo**
+
+**valorComplex = 5gh**
+
+**print(("valorComplex é uma variável do tipo {}".format(type(valorComplex))))**
