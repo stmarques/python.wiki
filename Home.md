@@ -1,15 +1,15 @@
 CARACTERÍSTICAS
 
-    criado em 1991 por Guido Van Rossum
-    Linguagem interpretada
-    Prioriza a legibilidade do código
-    Tipagem dinâmica
-    Sintaxe mais enxuta
-    Multiparadigma
-    Versátil e de uso geral
-    Computação científica
-    Licença livre aprovada pelo OSI e compatível com GPL
-    Desenvolvimento comunitário, aberto e gerenciado pela Python Software Foundation
+*     criado em 1991 por Guido Van Rossum
+*     Linguagem interpretada
+*     Prioriza a legibilidade do código
+*     Tipagem dinâmica
+*     Sintaxe mais enxuta
+*     Multiparadigma
+*     Versátil e de uso geral
+*     Computação científica
+*     Licença livre aprovada pelo OSI e compatível com GPL
+*     Desenvolvimento comunitário, aberto e gerenciado pela Python Software Foundation
 
 1º lugar na Index Tiobe (abril 2022): https://www.tiobe.com/tiobe-index/
 
