@@ -47,11 +47,10 @@ AMBIENTES DE DESENVOLVIMENTO
 
 
 OUTRAS IDES
-
-    PyDev: incluído na plataforma Eclipse (gratuito)
-    Python Tools para Visual Studio
-    Komodo
-    Pycharm: https://www.jetbrains.com/pycharm/download/download-thanks.html
+* PyDev: incluído na plataforma Eclipse (gratuito)
+* Python Tools para Visual Studio
+* Komodo
+* Pycharm: (https://www.jetbrains.com/pycharm/download/download-thanks.html)
 
 PROJETO ANACONDA
 
