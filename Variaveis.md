@@ -47,3 +47,5 @@ Ver mais:
 **valorComplex = 5gh**
 
 **print(("valorComplex é uma variável do tipo {}".format(type(valorComplex))))**
+
+[Wiki](https://github.com/stmarques/python/wiki/)
