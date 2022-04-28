@@ -2,9 +2,13 @@ Variáveis são espaços na memória para a realização de operações.
 
 Exemplo: ``soma = valor1 + valor2``
 
-Cada variável possui um endereço de memória, o nome atribuído a ela trata-se apenas de uma referência para o desenvolvedor. Ao estudar uma nova linguagem de programação, consulte sempre a documentação para verificar quais são os tipos de variáveis disponíveis
+> Cada variável possui um endereço de memória, o nome atribuído a ela trata-se apenas de uma referência para o desenvolvedor. Ao estudar uma nova linguagem de programação, consulte sempre a documentação para verificar quais são os tipos de variáveis disponíveis
 
-******str (string): texto******
+
+***
+
+
+**str (string): texto**
 
 ``valorString = "nome"``
 
