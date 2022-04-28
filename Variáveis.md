@@ -6,7 +6,6 @@ Cada variável possui um endereço de memória, o nome atribuído a ela trata-se
 
 Ao estudar uma nova linguagem de programação, consulte sempre a documentação para verificar quais são os tipos de variáveis disponíveis.
 
-***
 ## Atribuir variáveis
 
 ``variavel  =  "Olá, mundo!"``
