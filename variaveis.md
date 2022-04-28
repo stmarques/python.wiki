@@ -13,7 +13,7 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ``print (variavel)`` 
 
-## EXEMPLOS
+## TIPOS DE VARIAVEIS
 
 **str (string): texto**
 
