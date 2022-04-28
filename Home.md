@@ -1,4 +1,4 @@
-## CARACTERÍSTICAS
+## Características
 
 * Criado em 1991 por Guido Van Rossum
 * Linguagem interpretada
@@ -11,7 +11,7 @@
 * Licença livre aprovada pelo OSI e compatível com GPL
 * Desenvolvimento comunitário, aberto e gerenciado pela Python Software Foundation
 
-## TRILHAS
+## Trilhas
 
 * Inteligência Artificial
 * Data Science
@@ -21,14 +21,14 @@
 * Jogos (PyGame)
 * Mobile (KiVy)
 
-## PRINCIPAIS FRAMEWORS WEB
+## Principais frameworks web
 
 * Flask
 * Jinja
 * Django
 * Web2py
 
-## ALGUMAS BIBLIOTECAS
+## Algumas bibliotecas
 
 * NumPy: processamento número com vetores e matrizes.
 * SciPy: processamento de sinasis, equações diferenciais, álgebra linear, otimização, funções matemáticas e estatística.
@@ -37,7 +37,7 @@
 * Scikit-learn e TensorFlow: ferramenta para machine learning.
 * Stasmodels: estatística clássica, regressão linear, séries temporais.
 
-## AMBIENTES DE DESENVOLVIMENTO
+## Ambientes de desemvolvimento
 
 * Ipython e Jupyter: Ipython é um interpretador interetivo (Kernel), sendo o Jupyter notebook um aplicativo web que permite criar e compartilhar documentos com códito ativo.
 
@@ -45,13 +45,13 @@
 [spyder-ide](https://www.spyder-ide.org/)
 [anaconda](https://www.anaconda.com/)
 
-## OUTRAS IDES
+## Outras IDES
 * PyDev: incluído na plataforma Eclipse (gratuito)
 * Python Tools para Visual Studio
 * Komodo
 * Pycharm: https://www.jetbrains.com/pycharm/download/download-thanks.html
 
-## PROJETO ANACONDA
+## Projeto Anaconda
 
 * Ferramentas, bibliotecas e utilitários para construir, distribuir, instalar, atualizar e gerenciar softwares.
 * Integração com outras linguagens e ambientes.
