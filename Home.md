@@ -1,15 +1,15 @@
 CARACTERÍSTICAS
 
->     criado em 1991 por Guido Van Rossum
->     Linguagem interpretada
->     Prioriza a legibilidade do código
->     Tipagem dinâmica
->     Sintaxe mais enxuta
->     Multiparadigma
->     Versátil e de uso geral
->     Computação científica
->     Licença livre aprovada pelo OSI e compatível com GPL
->     Desenvolvimento comunitário, aberto e gerenciado pela Python Software Foundation
+* Criado em 1991 por Guido Van Rossum
+* Linguagem interpretada
+* Prioriza a legibilidade do código
+* Tipagem dinâmica
+* Sintaxe mais enxuta
+* Multiparadigma
+* Versátil e de uso geral
+* Computação científica
+* Licença livre aprovada pelo OSI e compatível com GPL
+* Desenvolvimento comunitário, aberto e gerenciado pela Python Software Foundation
 
 TRILHAS
 
