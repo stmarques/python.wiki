@@ -7,9 +7,9 @@ Cada variável possui um endereço de memória, o nome atribuído a ela trata-se
 
 str (string): texto
 
-``valorString = "nome"
+``valorString = "nome"``
 
-print(("valorString é uma variável do tipo {}".format(type(valorString))))``
+``print(("valorString é uma variável do tipo {}".format(type(valorString))))``
 
 int: números inteiros
 
