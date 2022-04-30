@@ -47,3 +47,13 @@ Ver mais:
 **valorComplex = 5gh**
 
 **print(("valorComplex é uma variável do tipo {}".format(type(valorComplex))))**
+
+## Exemplos:
+
+`ano = 1989`
+`nome = "Luke Skywalker"`
+`saldo = 50.30`
+`print(("O tipo da variavel ano é {}".format (type(ano))))`
+`print(("O tipo da variavel nome é {}".format (type(nome))))`
+`print(("O tipo da variavel saldo é {}".format (type(saldo))))`
+
