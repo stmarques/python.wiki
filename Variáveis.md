@@ -56,11 +56,11 @@ Ver mais:
 
 `saldo = 50.30`
 
-`print(("O tipo da variavel ano é {}".format (type(ano))))`
+`print(("O tipo da variável ano é {}".format (type(ano))))`
 
-`print(("O tipo da variavel nome é {}".format (type(nome))))`
+`print(("O tipo da variável nome é {}".format (type(nome))))`
 
-`print(("O tipo da variavel saldo é {}".format (type(saldo))))`
+`print(("O tipo da variável saldo é {}".format (type(saldo))))`
 
 ## Exemplo 2:
 
