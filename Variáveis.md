@@ -72,6 +72,6 @@ Ver mais:
 
 `idade = int(ano_atual) - int(ano_nascimento)`
 
-`print(idade)`
+`print("Você tem", idade,"anos de idade.")`
 
 
