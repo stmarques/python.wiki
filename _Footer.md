@@ -1,1 +1,0 @@
-![teste](https://www.google.com/search?q=python&client=firefox-b-d&source=lnms&tbm=isch&sa=X&ved=2ahUKEwjat4PS-Lz3AhW0rpUCHcywA54Q_AUoAXoECAIQAw&biw=1366&bih=643&dpr=1#imgrc=pNkg56wRVDF9HM)
