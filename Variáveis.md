@@ -48,7 +48,7 @@ Ver mais:
 
 **print(("valorComplex é uma variável do tipo {}".format(type(valorComplex))))**
 
-## Exemplos:
+## Exemplo 1:
 
 `ano = 1989`
 
@@ -61,5 +61,17 @@ Ver mais:
 `print(("O tipo da variavel nome é {}".format (type(nome))))`
 
 `print(("O tipo da variavel saldo é {}".format (type(saldo))))`
+
+## Exemplo 2:
+
+`nome = input ("Digite seu nome: ")`
+
+`ano_nascimento = input ("Digite seu ano de nascimento: ")`
+
+`ano_atual = input ("Digite o ano atual: ")`
+
+`idade = int(ano_atual) - int(ano_nascimento)`
+
+`print(idade)`
 
 
