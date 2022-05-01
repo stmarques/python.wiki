@@ -36,7 +36,7 @@ Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme
 
 ## Tipos de dados
 
-Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo programa. Os valores em Python são chamados de **objetos**. Os objetos são classificados em **classes** ou **tipos de dados**.
+Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo programa. Os valores em Python são chamados de **objetos**. Os objetos são classificados em **classes** ou **tipos de dados**.  
 
 Ao aprender uma linguagem é muito importante consultar a documentação para verificar quais são os tipos de variáveis disponíveis. 
 
@@ -56,7 +56,8 @@ Obs.: as _strings_ sempre aparecem envolvidas por aspas.
 
 ### Função para identificação de variáveis
 
-A função _type_ retorna o tipo do objeto, em outras palavras, ela exibe o tipo do dado contido na variável. 
+Por ser uma linguagem de tipagem dinâmica, o Python atribui automaticamente o tipo de cada dado declarado.
+Por tanto, utilize-se a função _type_ para retornar o tipo do dado. 
 
 **Exemplo 1:**
 
@@ -113,3 +114,5 @@ https://panda.ime.usp.br/pensepy/static/pensepy/02-Conceitos/conceitos.html
 https://mange.ifrn.edu.br/python/aprenda-com-py3/capitulo_03.html
 
 https://tdn.engpro.totvs.com.br/pages/viewpage.action?pageId=24347135
+
+https://www.alura.com.br/artigos/o-que-sao-as-tipagens-estatica-e-dinamica-em-programacao?gclid=Cj0KCQjwvLOTBhCJARIsACVldV3hkCHZ1xtyC_1z0e6WtsK4REW8ACTODEn5vk6gKUQGfMGjZPW7r6kaAlIgEALw_wcB
