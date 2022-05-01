@@ -12,14 +12,11 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme os exemplos adiante.
 
-**Considerações: **
+**Considerações:**
 
 * As atribuições ocorrem da esquerda para direita;
 * Ao declarar uma variável é preciso sempre atribuir um valor;
 * Os nomes das variáveis devem começar com uma letra ou um underline, enquanto o restante podem ser letras, números ou underlines;
-
-
-
 
 **Exemplo 1**
 
