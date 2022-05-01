@@ -101,3 +101,5 @@ Ver mais:
 ### Referências: 
 
 Pense Python: https://panda.ime.usp.br/pensepy/static/pensepy/02-Conceitos/conceitos.html
+
+https://tdn.engpro.totvs.com.br/pages/viewpage.action?pageId=24347135
