@@ -119,3 +119,5 @@ https://mange.ifrn.edu.br/python/aprenda-com-py3/capitulo_03.html
 https://tdn.engpro.totvs.com.br/pages/viewpage.action?pageId=24347135
 
 https://www.alura.com.br/artigos/o-que-sao-as-tipagens-estatica-e-dinamica-em-programacao?gclid=Cj0KCQjwvLOTBhCJARIsACVldV3hkCHZ1xtyC_1z0e6WtsK4REW8ACTODEn5vk6gKUQGfMGjZPW7r6kaAlIgEALw_wcB
+
+https://reulison.com.br/python-variaveis-e-valores/
