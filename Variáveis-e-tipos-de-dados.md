@@ -32,9 +32,11 @@ Tipos Básicos:
 
 • **string:** texto = "Bom dia", "x", "12", "f5"
 
+Obs.: as _strings_ sempre aparecem envolvidas por aspas. 
 
 
-## Exemplo 1: 
+
+## Exemplo 1: identificação de variáveis utilizando as função **type**
 
 **str (string): texto**
 
