@@ -40,7 +40,7 @@ Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo pr
 
 Ao aprender uma linguagem é muito importante consultar a documentação para verificar quais são os tipos de variáveis disponíveis. 
 
-**Tipos Básicos: **
+**Tipos Básicos:**
 
 • **int:** números inteiros = 1, 20, 1000
 
