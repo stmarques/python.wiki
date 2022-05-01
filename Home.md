@@ -1,6 +1,6 @@
 ## Características
 
-* Criado em 1991 por Guido Van Rossum, no [Centrum Wiskunde & Informatica - CWI](https://www.cwi.nl/), (Instituto Nacional de Pesquisa para Matemática e Ciência da Computação), na Holanda
+* Criado em 1991 por Guido Van Rossum, no [Centrum Wiskunde & Informatica - CWI](https://www.cwi.nl/) (Instituto Nacional de Pesquisa para Matemática e Ciência da Computação), na Holanda
 * Linguagem interpretada de alto nível
 * Suporta múltiplos **paradigmas de programação**: imperativo, orientado a objetos e funcional
 * Prioriza a legibilidade do código
