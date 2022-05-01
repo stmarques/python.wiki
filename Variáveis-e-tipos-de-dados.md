@@ -14,7 +14,7 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ``print (variavel)`` 
 
-## Exemplo 3:
+**Exemplo**
 
 `nome = input ("Digite seu nome: ")`
 
@@ -46,9 +46,9 @@ Tipos Básicos:
 
 Obs.: as _strings_ sempre aparecem envolvidas por aspas. 
 
-## Exemplos de identificação de variáveis utilizando as função _type_
+### Exemplos de identificação de variáveis utilizando as função _type_
 
-### Exemplo 1: 
+**Exemplo 1:**
 
 **Obs.:** a função _type_ retorna o tipo do objeto, em outras palavras, ela exibe o tipo do dado contido na variável. 
 
@@ -84,7 +84,7 @@ Ver mais:
 
 **print(("valorComplex é uma variável do tipo {}".format(type(valorComplex))))**
 
-### Exemplo 2:
+**Exemplo 2:**
 
 `ano = 1989`
 
