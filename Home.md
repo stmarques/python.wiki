@@ -63,4 +63,4 @@
 
 Python - Uma introdução à Linguagem: https://www.alura.com.br/artigos/python-uma-introducao-a-linguagem
 
-[Voltar ao início da página](https://github.com/stmarques/python/wiki#caracter%C3%ADsticas)
+[Voltar ao início da página](https://github.com/stmarques/python/wiki#caracter%C3%ADsticas)    [README](https://github.com/stmarques/python)
