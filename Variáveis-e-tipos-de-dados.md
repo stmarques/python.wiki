@@ -40,7 +40,7 @@ Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo pr
 
 Ao aprender uma linguagem é muito importante consultar a documentação para verificar quais são os tipos de variáveis disponíveis. 
 
-Tipos Básicos: 
+**Tipos Básicos: **
 
 • **int:** números inteiros = 1, 20, 1000
 
@@ -52,7 +52,7 @@ Tipos Básicos:
 
 • **string:** texto = "Bom dia", "x", "12", "f5"
 
-Obs.: as _strings_ sempre aparecem envolvidas por aspas. 
+**Obs.:** as _strings_ sempre aparecem envolvidas por aspas. 
 
 ### Função para identificação de variáveis
 
