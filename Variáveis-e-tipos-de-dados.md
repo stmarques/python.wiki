@@ -57,7 +57,7 @@ Ao aprender uma linguagem é muito importante consultar a documentação para ve
 ### Função para identificação de variáveis
 
 Por ser uma linguagem de tipagem dinâmica, o Python atribui automaticamente o tipo de cada dado declarado.
-Portanto, utilize-se a função _type_ para retornar o tipo do dado. 
+Portanto, utilize-se a função [_type_](https://docs.python.org/pt-br/3/library/functions.html#type) para retornar o tipo do dado. 
 
 **Exemplo 1:**
 
