@@ -1,9 +1,10 @@
 ## Características
 
-* Criado em 1991 por Guido Van Rossum
-* Linguagem interpretada
+* Criado em 1991 por Guido Van Rossum, no [Centrum Wiskunde & Informatica - CWI](https://www.cwi.nl/), (Instituto Nacional de Pesquisa para Matemática e Ciência da Computação), na Holanda
+* Linguagem interpretada de alto nível
+* Suporta múltiplos **paradigmas de programação**: imperativo, orientado a objetos e funcional
 * Prioriza a legibilidade do código
-* Tipagem dinâmica
+* Tipagem dinâmica, com gerenciamento automático de memória
 * Sintaxe mais enxuta
 * Multiparadigma
 * Versátil e de uso geral
@@ -57,3 +58,7 @@
 * Integração com outras linguagens e ambientes.
 * Construído por cientistas para cientistas.
 * Mais de 20 milhões de usuários em todo o mundo.
+
+### Referências
+
+Python - Uma introdução à Linguagem: https://www.alura.com.br/artigos/python-uma-introducao-a-linguagem
