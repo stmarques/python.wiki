@@ -29,18 +29,6 @@ Saída:
 
 **Exemplo 2**
 
-`nome = input ("Digite seu nome: ")`
-
-`ano_nascimento = input ("Digite seu ano de nascimento: ")`
-
-`ano_atual = input ("Digite o ano atual: ")`
-
-`idade = int(ano_atual) - int(ano_nascimento)`
-
-`print("Você tem", idade,"anos de idade.")`
-
-**Exemplo 3**
-
 `a = b = c = 1`
 
 `print(a, b, c)`
