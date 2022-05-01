@@ -102,4 +102,6 @@ Ver mais:
 
 https://panda.ime.usp.br/pensepy/static/pensepy/02-Conceitos/conceitos.html
 
+https://mange.ifrn.edu.br/python/aprenda-com-py3/capitulo_03.html
+
 https://tdn.engpro.totvs.com.br/pages/viewpage.action?pageId=24347135
