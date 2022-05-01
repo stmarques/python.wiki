@@ -23,6 +23,10 @@ Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme
 
 ``print (variavel)`` 
 
+Saída:
+
+`Olá, mundo!`
+
 **Exemplo 2**
 
 `nome = input ("Digite seu nome: ")`
