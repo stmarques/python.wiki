@@ -38,6 +38,8 @@ Obs.: as _strings_ sempre aparecem envolvidas por aspas.
 
 ## Exemplo 1: identificação de variáveis utilizando as função _type_
 
+**Obs.:** a função _type_ retorna o tipo do objeto, em outras palavras, ela exibe o tipo do dado contido na variável. 
+
 **str (string): texto**
 
 ``valorString = "nome"``
