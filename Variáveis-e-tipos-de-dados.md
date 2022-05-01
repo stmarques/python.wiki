@@ -36,7 +36,7 @@ Obs.: as _strings_ sempre aparecem envolvidas por aspas.
 
 
 
-## Exemplo 1: identificação de variáveis utilizando as função **type**
+## Exemplo 1: identificação de variáveis utilizando as função _type_
 
 **str (string): texto**
 
