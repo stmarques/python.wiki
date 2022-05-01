@@ -14,6 +14,18 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ``print (variavel)`` 
 
+## Exemplo 3:
+
+`nome = input ("Digite seu nome: ")`
+
+`ano_nascimento = input ("Digite seu ano de nascimento: ")`
+
+`ano_atual = input ("Digite o ano atual: ")`
+
+`idade = int(ano_atual) - int(ano_nascimento)`
+
+`print("Você tem", idade,"anos de idade.")`
+
 ## Tipos de dados
 
 Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo programa. Os valores em Python são chamados de **objetos**. Os objetos são classificados em **classes** ou **tipos de dados**.
@@ -34,9 +46,9 @@ Tipos Básicos:
 
 Obs.: as _strings_ sempre aparecem envolvidas por aspas. 
 
+## Exemplos de identificação de variáveis utilizando as função _type_
 
-
-## Exemplo 1: identificação de variáveis utilizando as função _type_
+### Exemplo 1: 
 
 **Obs.:** a função _type_ retorna o tipo do objeto, em outras palavras, ela exibe o tipo do dado contido na variável. 
 
@@ -72,7 +84,7 @@ Ver mais:
 
 **print(("valorComplex é uma variável do tipo {}".format(type(valorComplex))))**
 
-## Exemplo 2:
+### Exemplo 2:
 
 `ano = 1989`
 
@@ -86,19 +98,7 @@ Ver mais:
 
 `print(("O tipo da variável saldo é {}".format (type(saldo))))`
 
-## Exemplo 3:
-
-`nome = input ("Digite seu nome: ")`
-
-`ano_nascimento = input ("Digite seu ano de nascimento: ")`
-
-`ano_atual = input ("Digite o ano atual: ")`
-
-`idade = int(ano_atual) - int(ano_nascimento)`
-
-`print("Você tem", idade,"anos de idade.")`
-
-### Referências: 
+## Referências: 
 
 https://panda.ime.usp.br/pensepy/static/pensepy/02-Conceitos/conceitos.html
 
