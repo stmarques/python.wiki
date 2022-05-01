@@ -20,19 +20,21 @@ Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo pr
 
 Os objetos são classificados em **classes** ou **tipos de dados**.
 
+Ao aprender uma linguagem é muito importante consultar a documentação para verificar quais são os tipos de variáveis disponíveis. 
+
 Tipos Básicos: 
 
-• **int: **números inteiros = 1, 20, 1000
+• **int:** números inteiros = 1, 20, 1000
 
 • **float:** números reais (ponto flutuante) = 7.5, 2.07, 50.29
 
-• **complex: **número complexo = 4j, 5+2j, 15j
+• **complex:** número complexo = 4j, 5+2j, 15j
 
-• **bool: **valores lógicos = true, false, 1, 0
+• **bool:** valores lógicos = true, false, 1, 0
 
 • **string:** texto = "Bom dia", "x", "12", "f5"
 
-Ao aprender uma linguagem é muito importante consultar a documentação para verificar quais são os tipos de variáveis disponíveis. 
+
 
 ## Exemplo 1: 
 
