@@ -96,4 +96,6 @@ Ver mais:
 
 `print("Você tem", idade,"anos de idade.")`
 
+### Referências: 
 
+Pense Python: https://panda.ime.usp.br/pensepy/static/pensepy/02-Conceitos/conceitos.html
