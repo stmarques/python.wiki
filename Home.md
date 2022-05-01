@@ -62,3 +62,5 @@
 ## Referências
 
 Python - Uma introdução à Linguagem: https://www.alura.com.br/artigos/python-uma-introducao-a-linguagem
+
+[Voltar ao topo](https://github.com/stmarques/python/wiki#caracter%C3%ADsticas)
