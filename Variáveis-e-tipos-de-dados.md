@@ -15,6 +15,7 @@ Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme
 * As atribuições ocorrem da esquerda para direita;
 * Ao declarar uma variável é preciso sempre atribuir um valor;
 * Os nomes das variáveis devem começar com uma letra ou um underline, enquanto o restante podem ser letras, números ou underlines;
+* Também é possível atribuir um valor único a várias de uma variável (veja o exemplo 3);
 
 **Exemplo 1**
 
@@ -33,6 +34,14 @@ Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme
 `idade = int(ano_atual) - int(ano_nascimento)`
 
 `print("Você tem", idade,"anos de idade.")`
+
+**Exemplo 3**
+
+`a = b = c = 1`
+
+`print(a, b, c)`
+
+`<Saída:> 1 1 1`
 
 ## Tipos de dados
 
