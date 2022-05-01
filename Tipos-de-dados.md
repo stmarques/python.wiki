@@ -14,7 +14,7 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ``print (variavel)`` 
 
-## Tipos de variáveis
+## Tipos de dados
 
 **str (string): texto**
 
