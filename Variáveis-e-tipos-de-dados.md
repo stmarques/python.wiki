@@ -10,6 +10,8 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ### Comando para atribuição de variáveis
 
+Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme exemplos abaixo: 
+
 **Exemplo 1**
 
 ``variavel  =  "Olá, mundo!"``
@@ -50,7 +52,7 @@ Obs.: as _strings_ sempre aparecem envolvidas por aspas.
 
 ### Função para identificação de variáveis
 
-**Obs.:** a função _type_ retorna o tipo do objeto, em outras palavras, ela exibe o tipo do dado contido na variável. 
+A função _type_ retorna o tipo do objeto, em outras palavras, ela exibe o tipo do dado contido na variável. 
 
 **Exemplo 1:**
 
