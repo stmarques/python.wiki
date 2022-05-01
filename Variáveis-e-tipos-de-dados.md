@@ -10,7 +10,7 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ### Comando para atribuição de variáveis
 
-Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme os exemplos adiante.
+Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme os exemplos a seguir.
 
 **Considerações:**
 
