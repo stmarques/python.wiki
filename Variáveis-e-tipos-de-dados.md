@@ -8,13 +8,27 @@ Cada variável possui um endereço de memória, o nome atribuído a ela trata-se
 
 Ao estudar uma nova linguagem de programação, consulte sempre a documentação para verificar quais são os tipos de variáveis disponíveis.
 
-## Atribuir variáveis
+## Comando de atribuição de variáveis
 
 ``variavel  =  "Olá, mundo!"``
 
 ``print (variavel)`` 
 
 ## Tipos de dados
+
+Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo programa. Os valores em Python são chamados de **objetos**. 
+Os objetos são classificados em **classes** ou **tipos de dados**.
+
+Tipos Básicos: 
+• **int: **números inteiros = 1, 20, 1000
+• **float:** números reais (ponto flutuante) = 7.5, 2.07, 50.29
+• **complex: **número complexo = 4j, 5+2j, 15j
+• **bool: **valores lógicos = true, false, 1, 0
+• **string:** texto = "Bom dia", "x", "12", "f5"
+
+Ao aprender uma linguagem é muito importante consultar a documentação para verificar quais são os tipos de variáveis disponíveis. 
+
+## Exemplo 1: 
 
 **str (string): texto**
 
@@ -48,7 +62,7 @@ Ver mais:
 
 **print(("valorComplex é uma variável do tipo {}".format(type(valorComplex))))**
 
-## Exemplo 1:
+## Exemplo 2:
 
 `ano = 1989`
 
@@ -62,7 +76,7 @@ Ver mais:
 
 `print(("O tipo da variável saldo é {}".format (type(saldo))))`
 
-## Exemplo 2:
+## Exemplo 3:
 
 `nome = input ("Digite seu nome: ")`
 
