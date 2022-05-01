@@ -42,7 +42,7 @@ Ao aprender uma linguagem é muito importante consultar a documentação para ve
 
 **Tipos Básicos:**
 
-• [**int**](https://docs.python.org/pt-br/3/library/functions.html#int): números inteiros = 1, 20, 1000
+• **int**: números inteiros = 1, 20, 1000
 
 • **float:** números reais (ponto flutuante) = 7.5, 2.07, 50.29
 
