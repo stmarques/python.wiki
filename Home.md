@@ -59,6 +59,6 @@
 * Construído por cientistas para cientistas.
 * Mais de 20 milhões de usuários em todo o mundo.
 
-### Referências
+## Referências
 
 Python - Uma introdução à Linguagem: https://www.alura.com.br/artigos/python-uma-introducao-a-linguagem
