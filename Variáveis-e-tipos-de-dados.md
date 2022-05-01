@@ -16,9 +16,7 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ## Tipos de dados
 
-Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo programa. Os valores em Python são chamados de **objetos**. 
-
-Os objetos são classificados em **classes** ou **tipos de dados**.
+Ao atribuir uma variável, atribuímos um **valor** que será manipulado pelo programa. Os valores em Python são chamados de **objetos**. Os objetos são classificados em **classes** ou **tipos de dados**.
 
 Ao aprender uma linguagem é muito importante consultar a documentação para verificar quais são os tipos de variáveis disponíveis. 
 
