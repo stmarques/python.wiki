@@ -55,7 +55,7 @@ Ao aprender uma linguagem é muito importante consultar a documentação para ve
 
 • **string:** texto = "Bom dia", "x", "12", "f5"
 
-**Obs.:** as _strings_ sempre aparecem envolvidas por aspas. 
+**Obs.:** as _strings_ podem ser delimitadas por apóstrofos ('), aspas ("), ou três de cada (''' ou """). 
 
 ### Função para identificação de variáveis
 
