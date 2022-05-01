@@ -8,7 +8,7 @@ Cada variável possui um endereço de memória, o nome atribuído a ela trata-se
 
 Ao estudar uma nova linguagem de programação, consulte sempre a documentação para verificar quais são os tipos de variáveis disponíveis.
 
-## Comando de atribuição de variáveis
+### Comando para atribuição de variáveis
 
 **Exemplo 1**
 
@@ -48,11 +48,11 @@ Tipos Básicos:
 
 Obs.: as _strings_ sempre aparecem envolvidas por aspas. 
 
-### Exemplos de identificação de variáveis utilizando as função _type_
-
-**Exemplo 1:**
+### Função para identificação de variáveis
 
 **Obs.:** a função _type_ retorna o tipo do objeto, em outras palavras, ela exibe o tipo do dado contido na variável. 
+
+**Exemplo 1:**
 
 **str (string): texto**
 
