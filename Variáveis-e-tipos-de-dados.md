@@ -10,11 +10,13 @@ Ao estudar uma nova linguagem de programação, consulte sempre a documentação
 
 ## Comando de atribuição de variáveis
 
+**Exemplo 1**
+
 ``variavel  =  "Olá, mundo!"``
 
 ``print (variavel)`` 
 
-**Exemplo**
+**Exemplo 2**
 
 `nome = input ("Digite seu nome: ")`
 
