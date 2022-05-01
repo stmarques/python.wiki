@@ -41,7 +41,9 @@ Para atribuir uma variável em Python, basta utilizar o sinal de igual, conforme
 
 `print(a, b, c)`
 
-`Saída: 1 1 1`
+Saída: 
+
+`1 1 1`
 
 ## Tipos de dados
 
